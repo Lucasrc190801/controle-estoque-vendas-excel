@@ -21,6 +21,16 @@ Criar uma planilha que reúna dados de produtos, calcule indicadores automaticam
 - Gráfico de quantidade de produtos vendidos.
 - Gráfico de faturamento por produto.
 
+## Visualização do Projeto
+
+### Dados e Indicadores
+
+![Dados e indicadores](dashboard-dados.png)
+
+### Gráficos
+
+![Gráficos do dashboard](dashboard-graficos.png)
+
 ## Ferramentas e recursos utilizados
 
 - Microsoft Excel (versão online).
